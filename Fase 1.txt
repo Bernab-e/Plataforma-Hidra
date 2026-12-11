@@ -1,0 +1,12 @@
+Definir usuarios.
+
+administrador (Podra realizar cambios importantes sobre las actividades, fechas y avisos, asi como agregar a nuevos usuarios o eliminarlos, tambien podra definir responsabilidades a los demas usuarios asi como su tipo de usuario (supervisor o operativo))
+operativo (Pueden crear, eliminar o editar fechas en el calendrio, actividades y avisos, asi como solicitudes a los jefes o supervizores, tambien podran visualizar pero no decidir dichas solicitudes y publicar propuestas de proyectos o trabajos.)
+supervisor (Puede crear, eliminar o editar fechas en el calendrio, actividades y avisos, puede aprobar o rechazar solicitudes de los operativos y publicar propuestas de proyectos o trabajos.)
+
+nombre: Hidra / usuario: administrador
+nombre: Erik Bernabé / usuario: operativo
+nombre: Marcelino Osorio / usuario: supervisor
+nombre: Anel Oceguera / usuario: supervisor
+nombre: Daniela Rubio / usuario: operativo
+nombre: Ivan Perez / usuario: operativo

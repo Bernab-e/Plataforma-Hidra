@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HIDRA | Inicio Sesión</title>
+    <link rel="stylesheet" href="css/style.css"/>
+  </head>
+
+  <body>
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="*" alt="Logotipo HIDRA" />
+        <span class="brand-name">HIDRA</span>
+      </a>
+    </header>
+
+    <main class="login-page">
+      <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title" class="login-title">Inicio de Sesión</h1>
+      <p class="login-description">Plataforma Hidra</p>
+      <form class="login-form">
+        <div class="form-field">
+          <label for="username">Usuario:</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            autocomplete="username"
+            required
+            />
+        </div>
+        <div class="form-field">
+          <label for="password">Contraseña</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            required
+            />
+        </div>
+        <button type="submit">Entrar</button>
+      </form>
+    </section>
+    </main>
+  <script src="js/network-background.js"></script>
+  </body>
+</html>
